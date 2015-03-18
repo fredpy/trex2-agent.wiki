@@ -21,10 +21,11 @@ The code documentation when available is done using [doxygen](www.doxygen.org)
 
 While optional, T-REX build system will by default try to compile the europa plug-in. It can be deactivated by setting `WITH_EUROPA` to `OFF` via cmake, ccmake or cmake-gui. Otherwise the preferred version of [europa](https://code.google.com/p/europa-pso/) is the version 2.6 (there's a limited support for europa 2.5 but it has not been tested for a long time and remove some of this reactor functionalities).
 
+Other plug-ins can have further dependencies which we do not detail for the moment are all of those are optional.
+
 ### Contact 
 
 You can either post a message to [trex2-users](https://groups.google.com/forum/#!forum/trex2-users) mailing list or try to contact @fredpy directly.
-
 
 
 
