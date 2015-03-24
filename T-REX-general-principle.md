@@ -3,8 +3,11 @@ The motivation for T-REX was to bring goal directed control and planning down to
 ## Breaking down planning in more than one way
 
 A core idea of T-REX was to get away from the monolithic view of Sense-Plan-Act as a sequence. Especially it acknowledge that situated planning cannot been done completely (i.e. all the plan with both a long tailed horizon and deep details in the atomic actions/command sequence) nor the off-line assumption that most classic planner have can be sustained in a highly dynamic world. To do so it proposes to break down the use of planning on at least two significant ways:
- 1 Distribute planning into multiple components -- or reactors -- that are loosely interacting through a unified representation of the agent and world state
- 2 within each reactor give priority to execution as against the more classic design where deliberation preempt execution
+
+1. Distribute planning into multiple components -- or reactors -- that are loosely interacting 
+   through a unified representation of the agent and world state
+1. within each reactor give priority to execution as against the more classic design where 
+   deliberation preempt execution
 
 We are now detailing both of those details below
 
@@ -19,7 +22,5 @@ TODO: write about how the design impose one reactor to allow synchronization whi
 ## A synchronous view of the world
 
 TODO: talke about the problem of synchronization and state information propagation through the graph along with how it impact our choice to see all there actors sharing the same clock and -- for the time being -- impose all reactor to do their thing within a strict tick.
-
-
 
 
